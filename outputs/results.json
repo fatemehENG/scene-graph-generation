@@ -1,0 +1,142 @@
+{
+    "image_path": "data/images/img2.jpg",
+    "objects": [
+        {
+            "id": 0,
+            "label": "mouse",
+            "confidence": 0.8601285219192505,
+            "bbox": [
+                382.52288818359375,
+                354.95849609375,
+                482.6171875,
+                409.87762451171875
+            ],
+            "x_center": 432.5700378417969,
+            "y_center": 382.4180603027344
+        },
+        {
+            "id": 1,
+            "label": "tv",
+            "confidence": 0.7865813970565796,
+            "bbox": [
+                193.94509887695312,
+                2.311062812805176,
+                657.6386108398438,
+                145.30075073242188
+            ],
+            "x_center": 425.79185485839844,
+            "y_center": 73.80590677261353
+        },
+        {
+            "id": 2,
+            "label": "cup",
+            "confidence": 0.5709229111671448,
+            "bbox": [
+                4.593789577484131,
+                155.6932373046875,
+                80.04487609863281,
+                228.45034790039062
+            ],
+            "x_center": 42.31933283805847,
+            "y_center": 192.07179260253906
+        },
+        {
+            "id": 3,
+            "label": "keyboard",
+            "confidence": 0.5526748299598694,
+            "bbox": [
+                32.36083984375,
+                244.02857971191406,
+                398.4071350097656,
+                371.57574462890625
+            ],
+            "x_center": 215.3839874267578,
+            "y_center": 307.80216217041016
+        },
+        {
+            "id": 4,
+            "label": "toothbrush",
+            "confidence": 0.2900060713291168,
+            "bbox": [
+                49.98041915893555,
+                99.33934783935547,
+                82.752197265625,
+                157.48025512695312
+            ],
+            "x_center": 66.36630821228027,
+            "y_center": 128.4098014831543
+        }
+    ],
+    "relationships": [
+        {
+            "subject": 0,
+            "predicate": "below",
+            "object": 1
+        },
+        {
+            "subject": 0,
+            "predicate": "right_of",
+            "object": 2
+        },
+        {
+            "subject": 0,
+            "predicate": "below",
+            "object": 2
+        },
+        {
+            "subject": 0,
+            "predicate": "overlapping",
+            "object": 3
+        },
+        {
+            "subject": 0,
+            "predicate": "right_of",
+            "object": 4
+        },
+        {
+            "subject": 0,
+            "predicate": "below",
+            "object": 4
+        },
+        {
+            "subject": 1,
+            "predicate": "right_of",
+            "object": 2
+        },
+        {
+            "subject": 1,
+            "predicate": "above",
+            "object": 2
+        },
+        {
+            "subject": 1,
+            "predicate": "above",
+            "object": 3
+        },
+        {
+            "subject": 1,
+            "predicate": "right_of",
+            "object": 4
+        },
+        {
+            "subject": 2,
+            "predicate": "above",
+            "object": 3
+        },
+        {
+            "subject": 2,
+            "predicate": "overlapping",
+            "object": 4
+        },
+        {
+            "subject": 2,
+            "predicate": "near",
+            "object": 4
+        },
+        {
+            "subject": 3,
+            "predicate": "below",
+            "object": 4
+        }
+    ]
+}

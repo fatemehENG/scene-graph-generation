@@ -1,0 +1,16 @@
+{
+    "query": {
+        "target": "cup",
+        "direction": "right_of"
+    },
+    "results": [
+        {
+            "id": 0,
+            "label": "mouse"
+        },
+        {
+            "id": 1,
+            "label": "tv"
+        }
+    ]
+}
